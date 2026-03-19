@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Melancholae</title>
+  <style>
+    body {
+      margin: 0;
+      background: #0f0e0d;
+      color: #e7e2d9;
+      font-family: Georgia, serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 24px;
+    }
+
+    .box {
+      width: 100%;
+      max-width: 420px;
+      background: #1a1816;
+      padding: 36px 28px;
+      border-radius: 24px;
+      text-align: center;
+      border: 1px solid #3a352f;
+      box-shadow: 0 0 80px rgba(0,0,0,0.7);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .box::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      opacity: 0.06;
+      pointer-events: none;
+      background-image: radial-gradient(rgba(255,255,255,0.12) 0.7px, transparent 0.7px);
+      background-size: 8px 8px;
+    }
+
+    img {
+      width: 170px;
+      height: 170px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid #3a352f;
+      margin-bottom: 20px;
+      filter: contrast(0.95) brightness(0.9);
+    }
+
+    h1 {
+      margin: 0 0 20px;
+      font-weight: 500;
+      letter-spacing: 1.5px;
+    }
+
+    .label {
+      margin: 14px 0 8px;
+      font-size: 10px;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: #8e877c;
+    }
+
+    a {
+      display: block;
+      margin: 10px 0;
+      padding: 12px 14px;
+      background: #141210;
+      border: 1px solid #3a352f;
+      color: #e7e2d9;
+      text-decoration: none;
+      border-radius: 12px;
+      transition: all 0.2s ease;
+      position: relative;
+      z-index: 1;
+    }
+
+    a:hover {
+      background: #1f1c19;
+      transform: translateY(-2px);
+    }
+
+    footer {
+      margin-top: 18px;
+      font-size: 10px;
+      color: #6f695f;
+      position: relative;
+      z-index: 1;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <img src="https://res.cloudinary.com/dmo7ncvk0/image/upload/f_auto,q_auto/New_Project_3_adm9hz.jpg" alt="Melancholae" />
+
+    <h1>Melancholae</h1>
+
+    <div class="label">Listen</div>
+    <a href="https://open.spotify.com/artist/32tObEvW9g4cpjHAZohwaP?si=uNRwfegSQritFUPORDg0XA" target="_blank" rel="noreferrer">Spotify</a>
+    <a href="https://music.apple.com/us/artist/melancholae/1835044511" target="_blank" rel="noreferrer">Apple Music</a>
+    <a href="https://youtube.com/@melancholae?si=RtBT56dJgBXF4Kg8" target="_blank" rel="noreferrer">YouTube</a>
+    <a href="https://soundcloud.com/melancholae" target="_blank" rel="noreferrer">SoundCloud</a>
+
+    <div class="label">Follow</div>
+    <a href="https://www.instagram.com/melancholae" target="_blank" rel="noreferrer">Instagram</a>
+    <a href="https://www.tiktok.com/@melancholae90" target="_blank" rel="noreferrer">TikTok</a>
+    <a href="https://www.facebook.com/malee.premanath" target="_blank" rel="noreferrer">Facebook</a>
+
+    <footer>© Melancholae</footer>
+  </div>
+</body>
+</html>
